@@ -21,7 +21,6 @@ grid.addEventListener('click', async (e) => {
   else {
     if(!item.classList.contains('expanded')) {
       item.classList.add('active');
-
       const transition = await document.startViewTransition({
         update: () => {
           item.classList.add('expanded');
